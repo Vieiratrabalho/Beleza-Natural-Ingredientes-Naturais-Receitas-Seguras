@@ -1,0 +1,6 @@
+{
+  "name": "Beleza Natural Vol. 2",
+  "description": "E-book digital com 50 receitas naturais para rosto, corpo, mãos e lábios. Rotina simples, segura e acessível de autocuidado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
